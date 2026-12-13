@@ -1,0 +1,45 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T13:25:06.890900+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/google/professional-cloud-devops-engineer/view/",
+    "https://www.examtopics.com/exams/google/professional-cloud-network-engineer/",
+    "https://www.examtopics.com/exams/google/professional-cloud-network-engineer/view/",
+    "https://www.examtopics.com/exams/google/professional-cloud-security-engineer/",
+    "https://www.examtopics.com/exams/google/professional-cloud-security-engineer/view/",
+    "https://www.examtopics.com/exams/google/professional-collaboration-engineer/",
+    "https://www.examtopics.com/exams/google/professional-collaboration-engineer/view/",
+    "https://www.examtopics.com/exams/google/professional-data-engineer/",
+    "https://www.examtopics.com/exams/google/professional-data-engineer/view/",
+    "https://www.examtopics.com/exams/google/professional-google-workspace-administrator/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 1,
+  "fotografias_descargadas": 1,
+  "bytes_fotografias": 41869,
+  "recursos_pendientes": 49,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 41869,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04341/0000600001.png",
+      "archivo": "recursos/d1/d1577dbbace915f27858-0000600001.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 866656
+}
