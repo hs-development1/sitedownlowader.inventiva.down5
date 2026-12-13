@@ -1,0 +1,69 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T09:13:41.793978+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/avaya/78201x/view/",
+    "https://www.examtopics.com/exams/avaya/7893x/",
+    "https://www.examtopics.com/exams/avaya/7893x/view/",
+    "https://www.examtopics.com/exams/avixa/",
+    "https://www.examtopics.com/exams/avixa/avixa-cts/",
+    "https://www.examtopics.com/exams/avixa/avixa-cts/view/",
+    "https://www.examtopics.com/exams/axis-communications/",
+    "https://www.examtopics.com/exams/axis-communications/anve/",
+    "https://www.examtopics.com/exams/axis-communications/anve/view/",
+    "https://www.examtopics.com/exams/axis-communications/ax0-100/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 7,
+  "fotografias_descargadas": 7,
+  "bytes_fotografias": 234854,
+  "recursos_pendientes": 55,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 234854,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/avixa-cts/image1.png",
+      "archivo": "recursos/f2/f24839e71be9688910d6-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/avixa-cts/image2.png",
+      "archivo": "recursos/f8/f8cbb1e646cb295dbc61-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/avixa-cts/image3.png",
+      "archivo": "recursos/c7/c716c7f32673019d4af5-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/avixa-cts/image4.png",
+      "archivo": "recursos/91/91dbc95c3214972a2159-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/avixa-cts/image5.png",
+      "archivo": "recursos/8e/8ef13a5e254cb80e5989-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/anve/image1.png",
+      "archivo": "recursos/fc/fc78c458aa4e0412ea03-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/anve/image2.png",
+      "archivo": "recursos/71/71e01e45f1ed8d4a9350-image2.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 878293
+}
