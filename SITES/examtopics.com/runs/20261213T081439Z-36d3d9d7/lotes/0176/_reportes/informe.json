@@ -1,0 +1,109 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T12:53:53.094571+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/fortinet/nse6_fwb-560/view/",
+    "https://www.examtopics.com/exams/fortinet/nse6_fwb-61/",
+    "https://www.examtopics.com/exams/fortinet/nse6_fwb-61/view/",
+    "https://www.examtopics.com/exams/fortinet/nse6_fwf-64/",
+    "https://www.examtopics.com/exams/fortinet/nse6_fwf-64/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7-ada-6-3/",
+    "https://www.examtopics.com/exams/fortinet/nse7-ada-6-3/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7-cds-ar-7-6/",
+    "https://www.examtopics.com/exams/fortinet/nse7-cds-ar-7-6/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7-efw-7-0/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 17,
+  "fotografias_descargadas": 17,
+  "bytes_fotografias": 3288941,
+  "recursos_pendientes": 65,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 3288941,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04105/0000400001.png",
+      "archivo": "recursos/44/44877945957d4885066a-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04105/0000500001.png",
+      "archivo": "recursos/19/19c787a37114f5fcd4c9-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04105/0000600001.png",
+      "archivo": "recursos/6c/6c74077c50cf0f1a8bdb-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04105/0000900001.jpg",
+      "archivo": "recursos/9c/9c23ae5355c4ad35ed26-0000900001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04106/0000400001.png",
+      "archivo": "recursos/85/85779a560c30cf8b74a6-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04106/0000500001.jpg",
+      "archivo": "recursos/e7/e7bab6f7b956a7e673d5-0000500001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04106/0000600001.png",
+      "archivo": "recursos/90/90430b4b22915d54d20a-0000600001.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-ada-6-3/image1.png",
+      "archivo": "recursos/ea/eab4d6e8c88f429e16ad-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-ada-6-3/image2.png",
+      "archivo": "recursos/ed/ed6bc301b9f83766b11b-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-ada-6-3/image3.png",
+      "archivo": "recursos/ee/ee2265d9224e87fe5f15-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image1.png",
+      "archivo": "recursos/ab/ab696dcc95e1c492bce4-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image2.png",
+      "archivo": "recursos/3b/3b710b22f4dcbf5d3a48-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image3.png",
+      "archivo": "recursos/1b/1bc35f2433bb6a7e364d-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image4.png",
+      "archivo": "recursos/6d/6d2de81b5d81ee3f7460-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image5.png",
+      "archivo": "recursos/95/95bd7dc66846a02d629f-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image6.png",
+      "archivo": "recursos/99/99c1996e7b67d7bf2f3b-image6.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-cds-ar-7-6/image7.png",
+      "archivo": "recursos/62/6202fcac7028b945d01d-image7.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 4058123
+}
