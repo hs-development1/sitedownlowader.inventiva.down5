@@ -1,0 +1,53 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T23:26:32.161734+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/juniper/jn0-1302/",
+    "https://www.examtopics.com/exams/juniper/jn0-1302/view/",
+    "https://www.examtopics.com/exams/juniper/jn0-1330/",
+    "https://www.examtopics.com/exams/juniper/jn0-1330/view/",
+    "https://www.examtopics.com/exams/juniper/jn0-1331/",
+    "https://www.examtopics.com/exams/juniper/jn0-1331/view/",
+    "https://www.examtopics.com/exams/juniper/jn0-210/",
+    "https://www.examtopics.com/exams/juniper/jn0-210/view/",
+    "https://www.examtopics.com/exams/juniper/jn0-211/",
+    "https://www.examtopics.com/exams/juniper/jn0-211/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 3,
+  "fotografias_descargadas": 3,
+  "bytes_fotografias": 174152,
+  "recursos_pendientes": 51,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 174152,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/jn0-1302/image1.png",
+      "archivo": "recursos/36/36d20adce94c390c394e-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/jn0-1302/image2.png",
+      "archivo": "recursos/dc/dc48a673895a3ba72d8d-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/jn0-1302/image3.png",
+      "archivo": "recursos/bc/bc3d7db1eb521821e510-image3.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 910345
+}
