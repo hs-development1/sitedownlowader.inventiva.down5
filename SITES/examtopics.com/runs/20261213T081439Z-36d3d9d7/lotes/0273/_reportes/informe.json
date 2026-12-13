@@ -1,0 +1,53 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T15:35:07.101002+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/istqb/ctal-tav4-0/",
+    "https://www.examtopics.com/exams/istqb/ctal-tav4-0/view/",
+    "https://www.examtopics.com/exams/istqb/ctal-tm/",
+    "https://www.examtopics.com/exams/istqb/ctal-tm/view/",
+    "https://www.examtopics.com/exams/istqb/ctal-tta/",
+    "https://www.examtopics.com/exams/istqb/ctal-tta/view/",
+    "https://www.examtopics.com/exams/istqb/ctel-itp-atp/",
+    "https://www.examtopics.com/exams/istqb/ctel-itp-atp/view/",
+    "https://www.examtopics.com/exams/istqb/ctfl-2018/",
+    "https://www.examtopics.com/exams/istqb/ctfl-2018/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 3,
+  "fotografias_descargadas": 3,
+  "bytes_fotografias": 243979,
+  "recursos_pendientes": 51,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 243979,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/ctal-tav4-0/image1.png",
+      "archivo": "recursos/83/83d90b650d4e50890313-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ctal-tta/image1.png",
+      "archivo": "recursos/35/356278f1b0e786c7c506-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ctal-tta/image2.png",
+      "archivo": "recursos/97/975c05c7fa1e8a135930-image2.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 998327
+}
