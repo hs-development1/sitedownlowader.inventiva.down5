@@ -1,0 +1,81 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T09:27:47.698475+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/certinia/",
+    "https://www.examtopics.com/exams/certinia/psa-sysadmin/",
+    "https://www.examtopics.com/exams/certinia/psa-sysadmin/view/",
+    "https://www.examtopics.com/exams/certiport/",
+    "https://www.examtopics.com/exams/certiport/its-303/",
+    "https://www.examtopics.com/exams/certiport/its-303/view/",
+    "https://www.examtopics.com/exams/certnexus/",
+    "https://www.examtopics.com/exams/certnexus/cfr-310/",
+    "https://www.examtopics.com/exams/certnexus/cfr-310/view/",
+    "https://www.examtopics.com/exams/certnexus/cfr-410/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 10,
+  "fotografias_descargadas": 10,
+  "bytes_fotografias": 389397,
+  "recursos_pendientes": 64,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 389397,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/its-303/image1.png",
+      "archivo": "recursos/a0/a00cd2483a06e409f35e-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image2.png",
+      "archivo": "recursos/86/86c7c301ccfeb107c62b-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image3.png",
+      "archivo": "recursos/03/03b3e4677e6b8169030a-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image4.png",
+      "archivo": "recursos/c2/c2bc715ee4a10c866326-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image5.png",
+      "archivo": "recursos/5a/5a1dc27cd409c64b26fd-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image6.png",
+      "archivo": "recursos/7b/7bb2cbeefc635c36a2eb-image6.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image7.png",
+      "archivo": "recursos/7c/7ca304ac46327f5e841f-image7.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image8.png",
+      "archivo": "recursos/a9/a97a6e7fc413758b863d-image8.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image9.png",
+      "archivo": "recursos/7f/7f51378742b31fc3275e-image9.png"
+    },
+    {
+      "url": "https://img.examtopics.com/its-303/image10.png",
+      "archivo": "recursos/5f/5ff47bce19d1010e57b1-image10.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1017120
+}
