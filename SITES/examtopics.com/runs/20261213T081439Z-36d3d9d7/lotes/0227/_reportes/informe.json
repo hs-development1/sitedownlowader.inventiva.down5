@@ -1,0 +1,65 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T14:18:43.191091+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/huawei/h13-629/view/",
+    "https://www.examtopics.com/exams/huawei/h13-811-v2-2/",
+    "https://www.examtopics.com/exams/huawei/h13-811-v2-2/view/",
+    "https://www.examtopics.com/exams/huawei/h13-811-v3-5/",
+    "https://www.examtopics.com/exams/huawei/h13-811-v3-5/view/",
+    "https://www.examtopics.com/exams/huawei/h13-821-v3-5/",
+    "https://www.examtopics.com/exams/huawei/h13-821-v3-5/view/",
+    "https://www.examtopics.com/exams/huawei/h19-101-v5-0/",
+    "https://www.examtopics.com/exams/huawei/h19-101-v5-0/view/",
+    "https://www.examtopics.com/exams/huawei/h19-101-v6-0/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 6,
+  "fotografias_descargadas": 6,
+  "bytes_fotografias": 687103,
+  "recursos_pendientes": 54,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 687103,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/h13-811-v3-5/image1.png",
+      "archivo": "recursos/16/160bfe39451a549ce9af-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h13-811-v3-5/image2.png",
+      "archivo": "recursos/68/68237ba1cbcb7fba7af0-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h13-811-v3-5/image3.png",
+      "archivo": "recursos/8f/8f190b94ba8eff8e8dfb-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h13-811-v3-5/image4.png",
+      "archivo": "recursos/39/39de1b649d547d97e203-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h13-811-v3-5/image5.png",
+      "archivo": "recursos/da/da7b91599d1075d41fcd-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/h13-811-v3-5/image6.png",
+      "archivo": "recursos/99/99aed90bf388f696c2e6-image6.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1408679
+}
