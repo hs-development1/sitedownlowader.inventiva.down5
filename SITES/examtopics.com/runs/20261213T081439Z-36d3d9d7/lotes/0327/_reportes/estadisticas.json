@@ -1,0 +1,14 @@
+{
+  "version": "2.1.0",
+  "site": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "captured_at": "2026-12-14T00:46:47.565626+00:00",
+  "pages": 10,
+  "entities": 0,
+  "assets": 29,
+  "page_types": {
+    "general": 10
+  },
+  "full_text_chunks": [
+    "textos/parte-0001.jsonl.gz"
+  ]
+}
